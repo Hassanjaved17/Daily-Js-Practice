@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 25px;
+            box-sizing: border-box;
+        }
+
+        .grandparent {
+            height: 350px;
+            width: 350px;
+            border: 2px solid red;
+        }
+
+        .parent {
+            height: 250px;
+            width: 250px;
+            border: 2px solid blue;
+        }
+
+        .child {
+            height: 150px;
+            width: 150px;
+            border: 2px solid green;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="grandparent" id="one">
+        Grandparent
+        <div class="parent" id="two">
+            Parent
+            <div class="child" id="three">
+                Child
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+
+</html>
